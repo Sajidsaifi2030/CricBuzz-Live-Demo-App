@@ -1,48 +1,51 @@
-# CricBuzz-Live-Demo-App
-🏏 Cricbuzz LIVE is a real-time cricket score and match tracking web application built with HTML, CSS, JavaScript, Node.js, and Socket.IO. It features live match updates, user authentication, match information, ball-by-ball updates, predictions, and live chat — all in one platform.
-🏏 Cricbuzz LIVE
+# CricHeros Live
 
-Your Ultimate Real-Time Cricket Experience
+A realtime cricket match centre.
 
-Cricbuzz LIVE is a real-time cricket web application designed to provide an engaging cricket experience with live match updates and interactive features.
+## Features
 
-✨ Features
+- User signup and login
+- Admin and fan roles
+- Match scoreboard
+- Ball-by-ball demo feed
+- Socket.IO realtime updates
+- Match predictions
+- Leaderboard
+- Fan chat
+- Ask the Match
+- Responsive frontend
 
-- Live Cricket Scores
-- Real-Time Match Updates
-- Ball-by-Ball Information
-- User Authentication
-- Match Predictions
-- Live Chat
+## Requirements
 
-🛠️ Technologies Used
+- Node.js 18+
+- npm
 
-- HTML5
-- CSS3
-- JavaScript
-- Node.js
-- Express.js
-- Socket.IO
-- JWT Authentication
+## Installation
 
-🚀 How to Run
+1. Extract the project.
+2. Open the project in VS Code.
+3. Run:
 
-1. Clone the repository.
+npm install
 
-2. Install dependencies:
-   
-   "npm install"
+4. Copy .env.example to .env.
+5. Set a secure JWT_SECRET.
+6. Run:
 
-3. Create a ".env" file and add your secure "JWT_SECRET".
+npm start
 
-4. Start the server:
-   
-   "node server.js"
+7. Open http://localhost:3001
 
-5. Open your browser and visit:
-   
-   "http://localhost:3001"
+## Admin
 
-👨‍💻 Project
+Use the credentials configured in .env.
 
-Cricbuzz LIVE – Real-Time Cricket Web Application
+Change the default password before deployment.
+
+## Important
+
+The included demo match uses simulated cricket data.
+It is not an official live cricket feed.
+
+An external cricket data provider is needed
+for real-world match scores and player information.
